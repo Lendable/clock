@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "1f3b5aeaede2293d360fe13207078877",
+    "content-hash": "b09ea7a95a7236b74b0895e635fffbfa",
     "packages": [
         {
             "name": "psr/clock",
@@ -2364,16 +2364,16 @@
         },
         {
             "name": "phpunit/phpunit",
-            "version": "13.5.1",
+            "version": "13.5.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/sebastianbergmann/phpunit.git",
-                "reference": "ede8276846c273958e0ba99365099573ddaa8a39"
+                "reference": "cb9a141f02a3c8067286cae219f4514a2ddfd771"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/sebastianbergmann/phpunit/zipball/ede8276846c273958e0ba99365099573ddaa8a39",
-                "reference": "ede8276846c273958e0ba99365099573ddaa8a39",
+                "url": "https://api.github.com/repos/sebastianbergmann/phpunit/zipball/cb9a141f02a3c8067286cae219f4514a2ddfd771",
+                "reference": "cb9a141f02a3c8067286cae219f4514a2ddfd771",
                 "shasum": ""
             },
             "require": {
@@ -2445,7 +2445,7 @@
             "support": {
                 "issues": "https://github.com/sebastianbergmann/phpunit/issues",
                 "security": "https://github.com/sebastianbergmann/phpunit/security/policy",
-                "source": "https://github.com/sebastianbergmann/phpunit/tree/13.5.1"
+                "source": "https://github.com/sebastianbergmann/phpunit/tree/13.5.0"
             },
             "funding": [
                 {
@@ -2453,8 +2453,8 @@
                     "type": "other"
                 }
             ],
-            "time": "2026-12-04T09:37:08+00:00",
-            "published-time": "2026-12-04T09:38:22+00:00"
+            "time": "2026-12-04T04:21:11+00:00",
+            "published-time": "2026-12-04T04:27:48+00:00"
         },
         {
             "name": "psr/container",
