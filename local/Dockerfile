@@ -1,4 +1,4 @@
-FROM public.ecr.aws/docker/library/php:8.4-cli-alpine@sha256:dd23a8c78d751a4cfca589f6909e2ce16fca8af7c37d287686a69d1d4bbd50c2 AS base
+FROM public.ecr.aws/docker/library/php:8.4-cli-alpine@sha256:956b490b27ee583db3b5dc85b23dcec5103e03a87bdc32504350490349489f02 AS base
 
 ARG USER_ID=1000
 ARG GROUP_ID=1000
@@ -13,7 +13,7 @@ RUN addgroup --gid "${GROUP_ID}" "app" && \
     -s "/bin/sh" \
     "app"
 
-COPY --from=composer/composer:2.11.3-bin@sha256:2990de2e55e336422625cdac47b76dcf66a19e5b624d9c8b2f2c30a016242a58 /composer /usr/bin/composer
+COPY --from=composer/composer:2.11.4-bin@sha256:d3e0428ae2845c9a97ffc106720a3eacd8316729f976b760b29c226a84fce6af /composer /usr/bin/composer
 
 RUN apk add --no-cache git
 
