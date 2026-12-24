@@ -29,7 +29,7 @@
     "lendable/composer-license-checker": "^1.4.2",
     "lendable/phpunit-extensions": "^0.6",
     "liuggio/fastest": "^1.13",
-    "mikey179/vfsstream": "^1.6.12",
+    "mikey179/vfsstream": "^1.6.13",
     "php-cs-fixer/shim": "^3.95.33",
     "php-parallel-lint/php-parallel-lint": "^1.4",
     "phpstan/phpstan": "^2.4.0",
